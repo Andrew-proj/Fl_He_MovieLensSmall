@@ -17,7 +17,7 @@
 ---
 
 
-## 🔍 Visão Geral
+## Visão Geral
 
 Este projeto implementa e compara **11 configurações de aprendizado federado** para um sistema de recomendação de filmes, explorando três dimensões independentes:
 
@@ -185,7 +185,7 @@ RecSys-FL/
 
 ---
 
-## ⚙️ Instalação
+## Instalação
 
 ### Pré-requisitos
 

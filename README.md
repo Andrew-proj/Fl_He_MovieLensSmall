@@ -16,7 +16,7 @@
 
 ---
 
-## 📋 Sumário
+## Sumário
 
 - [Visão Geral](#-visão-geral)
 - [Arquitetura](#-arquitetura)
@@ -49,7 +49,7 @@ O modelo de recomendação é baseado em **Fatoração de Matrizes com SGD mini-
 
 ---
 
-## 🏗️ Arquitetura
+## Arquitetura
 
 ```
 ┌──────────────────────────────────────────────────────────────┐
@@ -77,7 +77,7 @@ O modelo de recomendação é baseado em **Fatoração de Matrizes com SGD mini-
 
 ---
 
-## 🧪 Experimentos
+## Experimentos
 
 ### Grade completa de experimentos
 
@@ -97,7 +97,7 @@ O modelo de recomendação é baseado em **Fatoração de Matrizes com SGD mini-
 
 ---
 
-## 📚 Fundamentação Teórica
+## Fundamentação Teórica
 
 ### Fatoração de Matrizes
 
@@ -161,7 +161,7 @@ Parâmetros usados:
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 RecSys-FL/
@@ -305,7 +305,7 @@ As métricas são calculadas no conjunto de teste (10% dos usuários, separados 
 
 ---
 
-## 🔒 Fluxo de Privacidade (HE + FedProx)
+## Fluxo de Privacidade (HE + FedProx)
 
 ```
 SERVIDOR                              CLIENTE
@@ -326,7 +326,7 @@ O servidor **nunca acessa** os modelos individuais dos clientes — apenas a mé
 
 ---
 
-## 📄 Licença
+## Licença
 
 Este projeto está licenciado sob a **MIT License** — veja o arquivo [LICENSE](LICENSE) para detalhes.
 

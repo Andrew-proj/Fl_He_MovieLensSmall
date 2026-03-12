@@ -16,19 +16,6 @@
 
 ---
 
-## Sumário
-
-- [Visão Geral](#-visão-geral)
-- [Arquitetura](#-arquitetura)
-- [Experimentos](#-experimentos)
-- [Fundamentação Teórica](#-fundamentação-teórica)
-- [Estrutura do Projeto](#-estrutura-do-projeto)
-- [Instalação](#-instalação)
-- [Como Executar](#-como-executar)
-- [Métricas de Avaliação](#-métricas-de-avaliação)
-- [Licença](#-licença)
-
----
 
 ## 🔍 Visão Geral
 

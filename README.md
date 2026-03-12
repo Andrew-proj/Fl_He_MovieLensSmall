@@ -179,7 +179,7 @@ RecSys-FL/
 │   └── ManualTenseal3_FedProx.py  # FedProx · HE CKKS · 10 clientes fixos
 │
 ├── 📂 flower/                     # Implementações com framework Flower
-│   ├── flower_fl_sem_lim.py       # FedAvg · Plaintext · 10% clientes
+│   ├── flower_fl_sem_lim.py       # FedAvg · Plaintext · 20% clientes
 │   ├── flower_fl_2.py             # FedAvg · Plaintext · 10 clientes fixos
 │   ├── flower_fl_3_FedProx.py     # FedProx · Plaintext · 10 clientes fixos
 │   ├── flower_fl_he.py            # FedAvg · HE CKKS · 10 clientes fixos
@@ -228,7 +228,7 @@ flwr
 tenseal
 ```
 
-### 4. Baixe o dataset MovieLens
+### 3. Baixe o dataset MovieLens
 
 ```bash
 # wget
@@ -244,7 +244,7 @@ A estrutura esperada após a extração é `data/ml-latest-small/ratings.csv`.
 
 ---
 
-## ▶️ Como Executar
+## Como Executar
 
 Todos os scripts são independentes e auto-contidos. Basta executar diretamente:
 
@@ -291,7 +291,7 @@ Todos os hiperparâmetros ficam no topo de cada arquivo e podem ser ajustados di
 
 ---
 
-## 📊 Métricas de Avaliação
+## Métricas de Avaliação
 
 As métricas são calculadas no conjunto de teste (10% dos usuários, separados por usuário — não por rating):
 
